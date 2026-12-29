@@ -36,17 +36,6 @@ const poolConfig: PoolConfig = process.env.DATABASE_URL
       ...(ssl ? { ssl } : {}),
     };
 
-export function getDbConfigSummary() {
-  return {
-    host: process.env.DATABASE_URL ? "(desde DATABASE_URL)" : (process.env.DB_HOST ?? "localhost"),
-    port: Number.isFinite(dbPort) ? dbPort : 5432,
-    database: process.env.DB_NAME ?? "cantos_misa",
-    ssl: dbSslEnabled,
-    rejectUnauthorized: dbSslRejectUnauthorized,
-    caLength: dbSslCa?.length ?? 0,
-  };
-}
-
 const globalForDb = globalThis as typeof globalThis & {
   pgPool?: Pool;
 };
