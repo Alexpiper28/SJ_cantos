@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { pool } from "@/lib/db";
 
+export const dynamic = "force-dynamic";
+
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://cantasjb.vercel.app";
 
 type CancionSlugRow = {
