@@ -1,8 +1,13 @@
-import type { RowDataPacket } from "mysql2";
+import type { Metadata } from "next";
 import CalendarioLiturgicoCliente from "./CalendarioLiturgicoCliente";
 import { pool } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
+
+export const metadata: Metadata = {
+  title: "Inicio",
+  description: "Calendario liturgico del dia y canciones recomendadas para la misa.",
+};
 
 type TiempoLiturgico = {
   nombre: string;
@@ -10,9 +15,9 @@ type TiempoLiturgico = {
   celebracion: string;
 };
 
-type TiempoLiturgicoRow = RowDataPacket & Partial<TiempoLiturgico>;
+type TiempoLiturgicoRow = Partial<TiempoLiturgico>;
 
-type CancionRecomendada = RowDataPacket & {
+type CancionRecomendada = {
   titulo: string;
   slug: string;
 };
@@ -25,11 +30,11 @@ const TIEMPO_POR_DEFECTO: TiempoLiturgico = {
 
 async function getTiempoLiturgico() {
   try {
-    const [rows] = await pool.query<TiempoLiturgicoRow[]>(`
+    const { rows } = await pool.query<TiempoLiturgicoRow>(`
       SELECT t.nombre, t.color, c.celebracion
       FROM calendario_liturgico c
       JOIN tiempos_liturgicos t ON c.tiempo_id = t.id
-      WHERE CURDATE() BETWEEN c.fecha_inicio AND c.fecha_fin
+      WHERE CURRENT_DATE BETWEEN c.fecha_inicio AND c.fecha_fin
       LIMIT 1
     `);
 
@@ -47,10 +52,14 @@ async function getTiempoLiturgico() {
 }
 
 async function getCancionesRecomendadas() {
-  const [rows] = await pool.query<CancionRecomendada[]>(
-    "SELECT titulo, slug FROM canciones ORDER BY id DESC LIMIT 8"
-  );
-  return rows ?? [];
+  try {
+    const { rows } = await pool.query<CancionRecomendada>(
+      "SELECT titulo, slug FROM canciones ORDER BY id DESC LIMIT 8"
+    );
+    return rows ?? [];
+  } catch {
+    return [];
+  }
 }
 
 export default async function Home() {

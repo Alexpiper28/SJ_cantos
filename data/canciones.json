@@ -1,0 +1,35 @@
+[
+  {
+    "titulo": "Alabare",
+    "slug": "alabare",
+    "autor": "Tradicional",
+    "instrumento": "Guitarra",
+    "tono_original": "C",
+    "categoria": "Entrada",
+    "tiempo_liturgico": "Tiempo Ordinario",
+    "letra": "[C]Alabare, alabare, alabare a mi Senor"
+  },
+  {
+    "titulo": "Pescador de Hombres",
+    "slug": "pescador-de-hombres",
+    "autor": "Cesareo Gabarain",
+    "instrumento": "Guitarra",
+    "tono_original": "G",
+    "categoria": "Comunion",
+    "tiempo_liturgico": "Tiempo Ordinario",
+    "letra": "[G]Tu has venido a la orilla..."
+  },
+  {
+    "titulo": "Padre Amerindio",
+    "slug": "padre-amerindio",
+    "autor": "Hermana Eugenia María Muñoz",
+    "instrumento": "Guitarra",
+    "tono_original": "G",
+    "categoria": "Comunion",
+    "tiempo_liturgico": "Tiempo Ordinario",
+    "letra": "[G]Tu has venido a la orilla..."
+  }
+
+
+
+]

@@ -1,0 +1,1552 @@
+Enero
+Tiempo de Navidad
+1	Jueves	S	
+ Santa María, Madre de Dios
+
+I
+2	Viernes	M	
+ Santos Basilio Magno y Gregorio de Nacianzo, obispos y doctores de la Iglesia
+
+3	Sábado
+ Sábado de la II Semana de Navidad
+
+m	
+ El Santísimo Nombre de Jesús
+
+4	Domingo	S	
+ La Epifanía del Señor
+
+II
+5	Lunes		
+ Lunes después de la Epifanía
+
+6	Martes		
+ Martes después de la Epifanía
+
+7	Miércoles
+ Miércoles después de la Epifanía
+
+m	
+ San Raimundo de Peñafort, presbítero
+
+8	Jueves		
+ Jueves después de la Epifanía
+
+9	Viernes		
+ Viernes después de la Epifanía
+
+10	Sábado	M	
+ Beata Ana de los Ángeles Monteagudo, virgen
+
+11	Domingo	F	
+ El Bautismo del Señor
+
+III
+Tiempo Ordinario
+12	Lunes		
+ Lunes de la I Semana del Tiempo Ordinario
+
+I
+13	Martes
+ Martes de la I Semana del Tiempo Ordinario
+
+m	
+ San Hilario, obispo y doctor de la Iglesia
+
+14	Miércoles		
+ Miércoles de la I Semana del Tiempo Ordinario
+
+15	Jueves		
+ Jueves de la I Semana del Tiempo Ordinario
+
+16	Viernes		
+ Viernes de la I Semana del Tiempo Ordinario
+
+17	Sábado	M	
+ San Antonio, abad
+
+18	Domingo		
+ II Domingo del Tiempo Ordinario
+
+II
+19	Lunes		
+ Lunes de la II Semana del Tiempo Ordinario
+
+20	Martes
+ Martes de la II Semana del Tiempo Ordinario
+
+m	
+ San Fabián, papa y mártir
+
+m	
+ San Sebastián, mártir
+
+21	Miércoles	M	
+ Santa Inés, virgen y mártir
+
+22	Jueves
+ Jueves de la II Semana del Tiempo Ordinario
+
+m	
+ San Vicente, diácono y mártir
+
+23	Viernes		
+ Viernes de la II Semana del Tiempo Ordinario
+
+24	Sábado	M	
+ San Francisco de Sales, obispo y doctor de la Iglesia
+
+25	Domingo		
+ III Domingo del Tiempo Ordinario
+
+III
+26	Lunes	M	
+ Santos Timoteo y Tito, obispos
+
+27	Martes
+ Martes de la III Semana del Tiempo Ordinario
+
+m	
+ Santa Ángela Merici, virgen
+
+28	Miércoles	M	
+ Santo Tomás de Aquino, presbítero y doctor de la Iglesia
+
+29	Jueves		
+ Jueves de la III Semana del Tiempo Ordinario
+
+30	Viernes		
+ Viernes de la III Semana del Tiempo Ordinario
+
+31	Sábado	M	
+ San Juan Bosco, presbítero
+
+Febrero
+Tiempo Ordinario
+1	Domingo		
+ IV Domingo del Tiempo Ordinario
+
+IV
+2	Lunes	F	
+ La Presentación del Señor
+
+3	Martes
+ Martes de la IV Semana del Tiempo Ordinario
+
+m	
+ San Blas, obispo y mártir
+
+m	
+ San Óscar, obispo
+
+4	Miércoles		
+ Miércoles de la IV Semana del Tiempo Ordinario
+
+5	Jueves	M	
+ Santa Águeda, virgen y mártir
+
+6	Viernes	M	
+ Santos Pablo Miki y compañeros, mártires
+
+7	Sábado
+ Sábado de la IV Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+8	Domingo		
+ V Domingo del Tiempo Ordinario
+
+I
+9	Lunes		
+ Lunes de la V Semana del Tiempo Ordinario
+
+10	Martes	M	
+ Santa Escolástica, virgen
+
+11	Miércoles
+ Miércoles de la V Semana del Tiempo Ordinario
+
+m	
+ Nuestra Señora de Lourdes
+
+12	Jueves		
+ Jueves de la V Semana del Tiempo Ordinario
+
+13	Viernes		
+ Viernes de la V Semana del Tiempo Ordinario
+
+14	Sábado	M	
+ Santos Cirilo, monje, y Metodio, obispo
+
+15	Domingo		
+ VI Domingo del Tiempo Ordinario
+
+II
+16	Lunes		
+ Lunes de la VI Semana del Tiempo Ordinario
+
+17	Martes
+ Martes de la VI Semana del Tiempo Ordinario
+
+m	
+ Los Santos Siete Fundadores de la Orden de los Servitas
+
+Cuaresma
+18	Miércoles		
+ Miércoles de Ceniza
+
+IV
+19	Jueves		
+ Jueves después de Ceniza
+
+20	Viernes		
+ Viernes después de Ceniza
+
+21	Sábado
+ Sábado después de Ceniza
+
+m*	
+ San Pedro Damián, obispo y doctor de la Iglesia
+
+22	Domingo		
+ I Domingo de Cuaresma
+
+I
+23	Lunes
+ Lunes de la I Semana de Cuaresma
+
+m*	
+ San Policarpo, obispo y mártir
+
+24	Martes		
+ Martes de la I Semana de Cuaresma
+
+25	Miércoles		
+ Miércoles de la I Semana de Cuaresma
+
+26	Jueves		
+ Jueves de la I Semana de Cuaresma
+
+27	Viernes
+ Viernes de la I Semana de Cuaresma
+
+m*	
+ San Gregorio de Narek, abad y doctor de la Iglesia
+
+28	Sábado		
+ Sábado de la I Semana de Cuaresma
+
+Marzo
+Cuaresma
+1	Domingo		
+ II Domingo de Cuaresma
+
+II
+2	Lunes		
+ Lunes de la II Semana de Cuaresma
+
+3	Martes		
+ Martes de la II Semana de Cuaresma
+
+4	Miércoles
+ Miércoles de la II Semana de Cuaresma
+
+m*	
+ San Casimiro
+
+5	Jueves		
+ Jueves de la II Semana de Cuaresma
+
+6	Viernes		
+ Viernes de la II Semana de Cuaresma
+
+7	Sábado
+ Sábado de la II Semana de Cuaresma
+
+m*	
+ Santas Perpetua y Felicidad, mártires
+
+8	Domingo		
+ III Domingo de Cuaresma
+
+III
+9	Lunes
+ Lunes de la III Semana de Cuaresma
+
+m*	
+ Santa Francisca Romana, religiosa
+
+10	Martes		
+ Martes de la III Semana de Cuaresma
+
+11	Miércoles		
+ Miércoles de la III Semana de Cuaresma
+
+12	Jueves		
+ Jueves de la III Semana de Cuaresma
+
+13	Viernes		
+ Viernes de la III Semana de Cuaresma
+
+14	Sábado		
+ Sábado de la III Semana de Cuaresma
+
+15	Domingo		
+ IV Domingo de Cuaresma «Laetare»
+
+IV
+16	Lunes		
+ Lunes de la IV Semana de Cuaresma
+
+17	Martes
+ Martes de la IV Semana de Cuaresma
+
+m*	
+ San Patricio, obispo
+
+18	Miércoles
+ Miércoles de la IV Semana de Cuaresma
+
+m*	
+ San Cirilo de Jerusalén, obispo y doctor de la Iglesia
+
+19	Jueves	S	
+ San José, esposo de la Bienaventurada Virgen María
+
+20	Viernes		
+ Viernes de la IV Semana de Cuaresma
+
+21	Sábado		
+ Sábado de la IV Semana de Cuaresma
+
+22	Domingo		
+ V Domingo de Cuaresma
+
+I
+23	Lunes		
+ Lunes de la V Semana de Cuaresma
+
+24	Martes		
+ Martes de la V Semana de Cuaresma
+
+25	Miércoles	S	
+ La Anunciación del Señor
+
+26	Jueves		
+ Jueves de la V Semana de Cuaresma
+
+27	Viernes		
+ Viernes de la V Semana de Cuaresma
+
+28	Sábado		
+ Sábado de la V Semana de Cuaresma
+
+29	Domingo		
+ Domingo de Ramos en la Pasión del Señor
+
+II
+30	Lunes		
+ Lunes Santo
+
+31	Martes		
+ Martes Santo
+
+Abril
+1	Miércoles		
+ Miércoles Santo
+
+II
+Triduo Pascual
+2	Jueves		
+ Jueves Santo en la Cena del Señor
+
+II
+3	Viernes		
+ Viernes Santo en la Pasión del Señor
+
+4	Sábado		
+ Sábado Santo de la Sepultura del Señor
+
+Tiempo Pascual
+5	Domingo		
+ Domingo de Pascua de la Resurrección del Señor
+
+I
+6	Lunes	S	
+ Lunes de la Octava de Pascua
+
+7	Martes	S	
+ Martes de la Octava de Pascua
+
+8	Miércoles	S	
+ Miércoles de la Octava de Pascua
+
+9	Jueves	S	
+ Jueves de la Octava de Pascua
+
+10	Viernes	S	
+ Viernes de la Octava de Pascua
+
+11	Sábado	S	
+ Sábado de la Octava de Pascua
+
+12	Domingo		
+ II Domingo de Pascua o de la Divina Misericordia
+
+13	Lunes
+ Lunes de la II Semana de Pascua
+
+II
+m	
+ San Martín I, papa y mártir
+
+14	Martes		
+ Martes de la II Semana de Pascua
+
+15	Miércoles		
+ Miércoles de la II Semana de Pascua
+
+16	Jueves		
+ Jueves de la II Semana de Pascua
+
+17	Viernes		
+ Viernes de la II Semana de Pascua
+
+18	Sábado		
+ Sábado de la II Semana de Pascua
+
+19	Domingo		
+ III Domingo de Pascua
+
+III
+20	Lunes		
+ Lunes de la III Semana de Pascua
+
+21	Martes
+ Martes de la III Semana de Pascua
+
+m	
+ San Anselmo, obispo y doctor de la Iglesia
+
+22	Miércoles		
+ Miércoles de la III Semana de Pascua
+
+23	Jueves
+ Jueves de la III Semana de Pascua
+
+m	
+ San Adalberto, obispo y mártir
+
+m	
+ San Jorge, mártir
+
+24	Viernes
+ Viernes de la III Semana de Pascua
+
+m	
+ San Fidel de Sigmaringa, presbítero y mártir
+
+25	Sábado	F	
+ San Marcos, evangelista
+
+26	Domingo		
+ IV Domingo de Pascua
+
+IV
+27	Lunes	F	
+ Santo Toribio de Mogrovejo, obispo
+
+28	Martes
+ Martes de la IV Semana de Pascua
+
+m	
+ San Luis María Grignion de Montfort, presbítero
+
+m	
+ San Pedro Chanel, presbítero y mártir
+
+29	Miércoles	M	
+ Santa Catalina de Siena, virgen y doctora de la Iglesia
+
+30	Jueves
+ Jueves de la IV Semana de Pascua
+
+m	
+ San Pío V, papa
+
+Mayo
+Tiempo Pascual
+1	Viernes
+ Viernes de la IV Semana de Pascua
+
+IV
+m	
+ San José Obrero
+
+2	Sábado	M	
+ San Atanasio, obispo y doctor de la Iglesia
+
+3	Domingo		
+ V Domingo de Pascua
+
+I
+4	Lunes	F	
+ Santos Felipe y Santiago, apóstoles
+
+5	Martes		
+ Martes de la V Semana de Pascua
+
+6	Miércoles		
+ Miércoles de la V Semana de Pascua
+
+7	Jueves		
+ Jueves de la V Semana de Pascua
+
+8	Viernes		
+ Viernes de la V Semana de Pascua
+
+9	Sábado		
+ Sábado de la V Semana de Pascua
+
+10	Domingo		
+ VI Domingo de Pascua
+
+II
+11	Lunes		
+ Lunes de la VI Semana de Pascua
+
+12	Martes
+ Martes de la VI Semana de Pascua
+
+m	
+ San Pancracio, mártir
+
+m	
+ Santos Nereo y Aquileo, mártires
+
+13	Miércoles
+ Miércoles de la VI Semana de Pascua
+
+m	
+ Nuestra Señora de Fátima
+
+14	Jueves	F	
+ San Matías, apóstol
+
+15	Viernes		
+ Viernes de la VI Semana de Pascua
+
+16	Sábado		
+ Sábado de la VI Semana de Pascua
+
+17	Domingo	S	
+ La Ascensión del Señor
+
+III
+18	Lunes
+ Lunes de la VII Semana de Pascua
+
+m	
+ San Juan I, papa y mártir
+
+19	Martes		
+ Martes de la VII Semana de Pascua
+
+20	Miércoles
+ Miércoles de la VII Semana de Pascua
+
+m	
+ San Bernardino de Siena, presbítero
+
+21	Jueves
+ Jueves de la VII Semana de Pascua
+
+m	
+ Santos Cristóbal Magallanes, presbítero, y compañeros, mártires
+
+22	Viernes
+ Viernes de la VII Semana de Pascua
+
+m	
+ Santa Rita de Casia, religiosa
+
+23	Sábado		
+ Sábado de la VII Semana de Pascua
+
+24	Domingo	S	
+ Domingo de Pentecostés
+
+I
+Tiempo Ordinario
+25	Lunes	M	
+ Bienaventurada Virgen María, Madre de la Iglesia
+
+IV
+26	Martes	F	
+ Santa Mariana de Jesús de Paredes, virgen
+
+27	Miércoles
+ Miércoles de la VIII Semana del Tiempo Ordinario
+
+m	
+ San Agustín de Canterbury, obispo
+
+m	
+ San Felipe Neri, presbítero
+
+28	Jueves	F	
+ Nuestro Señor Jesucristo, Sumo y Eterno Sacerdote
+
+29	Viernes
+ Viernes de la VIII Semana del Tiempo Ordinario
+
+m	
+ San Paolo VI, papa
+
+30	Sábado
+ Sábado de la VIII Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+31	Domingo	S	
+ La Santísima Trinidad
+
+Junio
+Tiempo Ordinario
+1	Lunes	M	
+ San Justino, mártir
+
+I
+2	Martes
+ Martes de la IX Semana del Tiempo Ordinario
+
+m	
+ Santos Marcelino y Pedro, mártires
+
+3	Miércoles	M	
+ Santos Carlos Luanga y compañeros, mártires
+
+4	Jueves		
+ Jueves de la IX Semana del Tiempo Ordinario
+
+5	Viernes	M	
+ San Bonifacio, obispo y mártir
+
+6	Sábado
+ Sábado de la IX Semana del Tiempo Ordinario
+
+m	
+ San Norberto, obispo
+
+m	
+ Santa María en sábado
+
+7	Domingo	S	
+ El Cuerpo y la Sangre Santísimos de Cristo
+
+II
+8	Lunes		
+ Lunes de la X Semana del Tiempo Ordinario
+
+9	Martes
+ Martes de la X Semana del Tiempo Ordinario
+
+m	
+ San Efrén, diácono y doctor de la Iglesia
+
+10	Miércoles		
+ Miércoles de la X Semana del Tiempo Ordinario
+
+11	Jueves	M	
+ San Bernabé, apóstol
+
+12	Viernes	S	
+ El Sagrado Corazón de Jesús
+
+13	Sábado	M	
+ El Inmaculado Corazón de María
+
+14	Domingo		
+ XI Domingo del Tiempo Ordinario
+
+III
+15	Lunes		
+ Lunes de la XI Semana del Tiempo Ordinario
+
+16	Martes		
+ Martes de la XI Semana del Tiempo Ordinario
+
+17	Miércoles		
+ Miércoles de la XI Semana del Tiempo Ordinario
+
+18	Jueves		
+ Jueves de la XI Semana del Tiempo Ordinario
+
+19	Viernes
+ Viernes de la XI Semana del Tiempo Ordinario
+
+m	
+ San Romualdo, abad
+
+20	Sábado
+ Sábado de la XI Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+21	Domingo		
+ XII Domingo del Tiempo Ordinario
+
+IV
+22	Lunes
+ Lunes de la XII Semana del Tiempo Ordinario
+
+m	
+ San Paulino de Nola, obispo
+
+m	
+ Santos Juan Fisher, obispo, y Tomás Moro, mártires
+
+23	Martes		
+ Martes de la XII Semana del Tiempo Ordinario
+
+24	Miércoles	S	
+ El Nacimiento de San Juan Bautista
+
+25	Jueves		
+ Jueves de la XII Semana del Tiempo Ordinario
+
+26	Viernes
+ Viernes de la XII Semana del Tiempo Ordinario
+
+m	
+ San Josemaría Escrivá de Balaguer, presbítero
+
+27	Sábado
+ Sábado de la XII Semana del Tiempo Ordinario
+
+m	
+ San Cirilo de Alejandría, obispo y doctor de la Iglesia
+
+m	
+ Santa María en sábado
+
+28	Domingo		
+ XIII Domingo del Tiempo Ordinario
+
+I
+29	Lunes	S	
+ Santos Pedro y Pablo, apóstoles
+
+30	Martes
+ Martes de la XIII Semana del Tiempo Ordinario
+
+m	
+ Los Santos Primeros mártires de la Iglesia de Roma
+
+Julio
+Tiempo Ordinario
+1	Miércoles		
+ Miércoles de la XIII Semana del Tiempo Ordinario
+
+I
+2	Jueves		
+ Jueves de la XIII Semana del Tiempo Ordinario
+
+3	Viernes	F	
+ Santo Tomás, apóstol
+
+4	Sábado
+ Sábado de la XIII Semana del Tiempo Ordinario
+
+m	
+ Santa Isabel de Portugal
+
+m	
+ Santa María en sábado
+
+5	Domingo		
+ XIV Domingo del Tiempo Ordinario
+
+II
+6	Lunes
+ Lunes de la XIV Semana del Tiempo Ordinario
+
+m	
+ Santa María Goretti, virgen y mártir
+
+7	Martes		
+ Martes de la XIV Semana del Tiempo Ordinario
+
+8	Miércoles		
+ Miércoles de la XIV Semana del Tiempo Ordinario
+
+9	Jueves
+ Jueves de la XIV Semana del Tiempo Ordinario
+
+m	
+ Santos Agustín Zhao Rong, presbítero, y compañeros, mártires
+
+10	Viernes		
+ Viernes de la XIV Semana del Tiempo Ordinario
+
+11	Sábado	M	
+ San Benito, abad
+
+12	Domingo		
+ XV Domingo del Tiempo Ordinario
+
+III
+13	Lunes
+ Lunes de la XV Semana del Tiempo Ordinario
+
+m	
+ San Enrique
+
+14	Martes	F	
+ San Francisco Solano, presbítero
+
+15	Miércoles	M	
+ San Buenaventura, obispo y doctor de la Iglesia
+
+16	Jueves
+ Jueves de la XV Semana del Tiempo Ordinario
+
+m	
+ Nuestra Señora del Carmen
+
+17	Viernes		
+ Viernes de la XV Semana del Tiempo Ordinario
+
+18	Sábado
+ Sábado de la XV Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+19	Domingo		
+ XVI Domingo del Tiempo Ordinario
+
+IV
+20	Lunes
+ Lunes de la XVI Semana del Tiempo Ordinario
+
+m	
+ San Apolinar, obispo y mártir
+
+21	Martes
+ Martes de la XVI Semana del Tiempo Ordinario
+
+m	
+ San Lorenzo de Brindis, presbítero y doctor de la Iglesia
+
+22	Miércoles	F	
+ Santa María Magdalena
+
+23	Jueves
+ Jueves de la XVI Semana del Tiempo Ordinario
+
+m	
+ Santa Brígida de Suecia, religiosa
+
+24	Viernes
+ Viernes de la XVI Semana del Tiempo Ordinario
+
+m	
+ San Chárbel Makhlouf, presbítero
+
+25	Sábado	F	
+ Santiago, apóstol
+
+26	Domingo		
+ XVII Domingo del Tiempo Ordinario
+
+I
+27	Lunes		
+ Lunes de la XVII Semana del Tiempo Ordinario
+
+28	Martes	F	
+ Bienaventurada Virgen María, Reina de la paz
+
+29	Miércoles	M	
+ Santos Marta, María y Lázaro
+
+30	Jueves
+ Jueves de la XVII Semana del Tiempo Ordinario
+
+m	
+ San Pedro Crisólogo, obispo y doctor de la Iglesia
+
+31	Viernes	M	
+ San Ignacio de Loyola, presbítero
+
+Agosto
+Tiempo Ordinario
+1	Sábado	M	
+ San Alfonso María de Ligorio, obispo y doctor de la Iglesia
+
+I
+2	Domingo		
+ XVIII Domingo del Tiempo Ordinario
+
+II
+3	Lunes		
+ Lunes de la XVIII Semana del Tiempo Ordinario
+
+4	Martes	M	
+ San Juan María Vianney, presbítero
+
+5	Miércoles
+ Miércoles de la XVIII Semana del Tiempo Ordinario
+
+m	
+ La Dedicación de la Basílica de Santa María
+
+6	Jueves	F	
+ La Transfiguración del Señor
+
+7	Viernes
+ Viernes de la XVIII Semana del Tiempo Ordinario
+
+m	
+ San Cayetano, presbítero
+
+m	
+ Santos Sixto II, papa, y compañeros, mártires
+
+8	Sábado	M	
+ Santo Domingo, presbítero
+
+9	Domingo		
+ XIX Domingo del Tiempo Ordinario
+
+III
+10	Lunes	F	
+ San Lorenzo, diácono y mártir
+
+11	Martes	M	
+ Santa Clara, virgen
+
+12	Miércoles
+ Miércoles de la XIX Semana del Tiempo Ordinario
+
+m	
+ Santa Juana Francisca de Chantal, religiosa
+
+13	Jueves
+ Jueves de la XIX Semana del Tiempo Ordinario
+
+m	
+ Santos Ponciano, papa, e Hipólito, presbítero, mártires
+
+14	Viernes	M	
+ San Maximiliano María Kolbe, presbítero y mártir
+
+15	Sábado	S	
+ La Asunción de la Santísima Virgen María
+
+16	Domingo		
+ XX Domingo del Tiempo Ordinario
+
+IV
+17	Lunes		
+ Lunes de la XX Semana del Tiempo Ordinario
+
+18	Martes		
+ Martes de la XX Semana del Tiempo Ordinario
+
+19	Miércoles
+ Miércoles de la XX Semana del Tiempo Ordinario
+
+m	
+ San Juan Eudes, presbítero
+
+20	Jueves	M	
+ San Bernardo, abad y doctor de la Iglesia
+
+21	Viernes	M	
+ San Pío X, papa
+
+22	Sábado	M	
+ La Santísima Virgen María, Reina
+
+23	Domingo		
+ XXI Domingo del Tiempo Ordinario
+
+I
+24	Lunes	F	
+ San Bartolomé, apóstol
+
+25	Martes
+ Martes de la XXI Semana del Tiempo Ordinario
+
+m	
+ San José de Calasanz, presbítero
+
+m	
+ San Luis de Francia
+
+26	Miércoles		
+ Miércoles de la XXI Semana del Tiempo Ordinario
+
+27	Jueves	M	
+ Santa Mónica
+
+28	Viernes	M	
+ San Agustín, obispo y doctor de la Iglesia
+
+29	Sábado	M	
+ El Martirio de San Juan Bautista
+
+30	Domingo	S	
+ Santa Rosa de Lima, virgen
+
+II
+31	Lunes		
+ Lunes de la XXII Semana del Tiempo Ordinario
+
+Septiembre
+Tiempo Ordinario
+1	Martes		
+ Martes de la XXII Semana del Tiempo Ordinario
+
+II
+2	Miércoles		
+ Miércoles de la XXII Semana del Tiempo Ordinario
+
+3	Jueves	M	
+ San Gregorio Magno, papa y doctor de la Iglesia
+
+4	Viernes		
+ Viernes de la XXII Semana del Tiempo Ordinario
+
+5	Sábado
+ Sábado de la XXII Semana del Tiempo Ordinario
+
+m	
+ Santa Teresa de Calcuta, virgen
+
+m	
+ Santa María en sábado
+
+6	Domingo		
+ XXIII Domingo del Tiempo Ordinario
+
+III
+7	Lunes		
+ Lunes de la XXIII Semana del Tiempo Ordinario
+
+8	Martes	F	
+ La Natividad de la Bienaventurada Virgen María
+
+9	Miércoles
+ Miércoles de la XXIII Semana del Tiempo Ordinario
+
+m	
+ San Pedro Claver, presbítero
+
+10	Jueves		
+ Jueves de la XXIII Semana del Tiempo Ordinario
+
+11	Viernes		
+ Viernes de la XXIII Semana del Tiempo Ordinario
+
+12	Sábado
+ Sábado de la XXIII Semana del Tiempo Ordinario
+
+m	
+ El Santísimo Nombre de María
+
+13	Domingo		
+ XXIV Domingo del Tiempo Ordinario
+
+IV
+14	Lunes		
+ Lunes de la XXIV Semana del Tiempo Ordinario
+
+15	Martes	M	
+ Nuestra Señora de los Dolores
+
+16	Miércoles	M	
+ Santos Cornelio, papa, y Cipriano, obispo, mártires
+
+17	Jueves
+ Jueves de la XXIV Semana del Tiempo Ordinario
+
+m	
+ San Roberto Belarmino, obispo y doctor de la Iglesia
+
+m	
+ Santa Hildegarda de Bingen, virgen y doctora de la Iglesia
+
+18	Viernes	F	
+ San Juan Macías, religioso
+
+19	Sábado
+ Sábado de la XXIV Semana del Tiempo Ordinario
+
+m	
+ San Jenaro, obispo y mártir
+
+m	
+ Santa María en sábado
+
+20	Domingo		
+ XXV Domingo del Tiempo Ordinario
+
+I
+21	Lunes	F	
+ San Mateo, apóstol y evangelista
+
+22	Martes		
+ Martes de la XXV Semana del Tiempo Ordinario
+
+23	Miércoles	M	
+ San Pío de Pietrelcina, presbítero
+
+24	Jueves
+ Jueves de la XXV Semana del Tiempo Ordinario
+
+m	
+ Nuestra Señora de la Merced
+
+25	Viernes		
+ Viernes de la XXV Semana del Tiempo Ordinario
+
+26	Sábado
+ Sábado de la XXV Semana del Tiempo Ordinario
+
+m	
+ Santos Cosme y Damián, mártires
+
+m	
+ Santa María en sábado
+
+27	Domingo		
+ XXVI Domingo del Tiempo Ordinario
+
+II
+28	Lunes
+ Lunes de la XXVI Semana del Tiempo Ordinario
+
+m	
+ San Wenceslao, mártir
+
+m	
+ Santos Lorenzo Ruiz y compañeros, mártires
+
+29	Martes	F	
+ Santos Miguel, Gabriel y Rafael, arcángeles
+
+30	Miércoles	M	
+ San Jerónimo, presbítero y doctor de la Iglesia
+
+Octubre
+Tiempo Ordinario
+1	Jueves	M	
+ Santa Teresa del Niño Jesús, virgen y doctora de la Iglesia
+
+II
+2	Viernes	M	
+ Los Santos Ángeles Custodios
+
+3	Sábado
+ Sábado de la XXVI Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+4	Domingo		
+ XXVII Domingo del Tiempo Ordinario
+
+III
+5	Lunes
+ Lunes de la XXVII Semana del Tiempo Ordinario
+
+m	
+ Santa Faustina Kowalska, virgen
+
+6	Martes
+ Martes de la XXVII Semana del Tiempo Ordinario
+
+m	
+ San Bruno, presbítero
+
+7	Miércoles	M	
+ Nuestra Señora del Rosario
+
+8	Jueves		
+ Jueves de la XXVII Semana del Tiempo Ordinario
+
+9	Viernes
+ Viernes de la XXVII Semana del Tiempo Ordinario
+
+m	
+ San Juan Enrique Newman, presbítero y doctor de la Iglesia
+
+m	
+ San Juan Leonardi, presbítero
+
+m	
+ Santos Dionisio, obispo, y compañeros, mártires
+
+10	Sábado
+ Sábado de la XXVII Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+11	Domingo		
+ XXVIII Domingo del Tiempo Ordinario
+
+IV
+12	Lunes
+ Lunes de la XXVIII Semana del Tiempo Ordinario
+
+m	
+ Bienaventurada Virgen María del Pilar
+
+m	
+ San Carlo Acutis
+
+13	Martes		
+ Martes de la XXVIII Semana del Tiempo Ordinario
+
+14	Miércoles
+ Miércoles de la XXVIII Semana del Tiempo Ordinario
+
+m	
+ San Calixto I, papa y mártir
+
+15	Jueves	M	
+ Santa Teresa de Jesús, virgen y doctora de la Iglesia
+
+16	Viernes
+ Viernes de la XXVIII Semana del Tiempo Ordinario
+
+m	
+ Santa Eduviges, religiosa
+
+m	
+ Santa Margarita María de Alacoque, virgen
+
+17	Sábado	M	
+ San Ignacio de Antioquía, obispo y mártir
+
+18	Domingo		
+ XXIX Domingo del Tiempo Ordinario
+
+I
+19	Lunes
+ Lunes de la XXIX Semana del Tiempo Ordinario
+
+m	
+ San Pablo de la Cruz, presbítero
+
+m	
+ Santos Juan de Brébeuf e Isaac Jogues, presbíteros, y compañeros, mártires
+
+20	Martes		
+ Martes de la XXIX Semana del Tiempo Ordinario
+
+21	Miércoles		
+ Miércoles de la XXIX Semana del Tiempo Ordinario
+
+22	Jueves
+ Jueves de la XXIX Semana del Tiempo Ordinario
+
+m	
+ San Juan Pablo II, papa
+
+23	Viernes
+ Viernes de la XXIX Semana del Tiempo Ordinario
+
+m	
+ San Juan de Capistrano, presbítero
+
+24	Sábado
+ Sábado de la XXIX Semana del Tiempo Ordinario
+
+m	
+ San Antonio María Claret, obispo
+
+m	
+ Santa María en sábado
+
+25	Domingo		
+ XXX Domingo del Tiempo Ordinario
+
+II
+26	Lunes		
+ Lunes de la XXX Semana del Tiempo Ordinario
+
+27	Martes		
+ Martes de la XXX Semana del Tiempo Ordinario
+
+28	Miércoles	F	
+ Nuestro Señor de los Milagros
+
+29	Jueves	F	
+ Santos Simón y Judas, apóstoles
+
+30	Viernes		
+ Viernes de la XXX Semana del Tiempo Ordinario
+
+31	Sábado
+ Sábado de la XXX Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+Noviembre
+Tiempo Ordinario
+1	Domingo	S	
+ Todos los Santos
+
+III
+2	Lunes		
+ Conmemoración de todos los Fieles Difuntos
+
+3	Martes	S	
+ San Martín de Porres, religioso
+
+4	Miércoles	M	
+ San Carlos Borromeo, obispo
+
+5	Jueves		
+ Jueves de la XXXI Semana del Tiempo Ordinario
+
+6	Viernes		
+ Viernes de la XXXI Semana del Tiempo Ordinario
+
+7	Sábado
+ Sábado de la XXXI Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+8	Domingo		
+ XXXII Domingo del Tiempo Ordinario
+
+IV
+9	Lunes	F	
+ La Dedicación de la Basílica de Letrán
+
+10	Martes	M	
+ San León el Magno, papa y doctor de la Iglesia
+
+11	Miércoles	M	
+ San Martín de Tours, obispo
+
+12	Jueves	M	
+ San Josafat, obispo y mártir
+
+13	Viernes		
+ Viernes de la XXXII Semana del Tiempo Ordinario
+
+14	Sábado
+ Sábado de la XXXII Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+15	Domingo		
+ XXXIII Domingo del Tiempo Ordinario
+
+I
+16	Lunes
+ Lunes de la XXXIII Semana del Tiempo Ordinario
+
+m	
+ Santa Gertrudis, virgen
+
+m	
+ Santa Margarita de Escocia
+
+17	Martes	M	
+ Santa Isabel de Hungría, religiosa
+
+18	Miércoles
+ Miércoles de la XXXIII Semana del Tiempo Ordinario
+
+m	
+ La Dedicación de las Basílicas de los Santos Pedro y Pablo, apóstoles
+
+19	Jueves		
+ Jueves de la XXXIII Semana del Tiempo Ordinario
+
+20	Viernes		
+ Viernes de la XXXIII Semana del Tiempo Ordinario
+
+21	Sábado	M	
+ La Presentación de la Santísima Virgen María
+
+22	Domingo	S	
+ Nuestro Señor Jesucristo, Rey del Universo
+
+II
+23	Lunes
+ Lunes de la XXXIV Semana del Tiempo Ordinario
+
+m	
+ San Clemente I, papa y mártir
+
+m	
+ San Columbano, abad
+
+24	Martes	M	
+ Santos Andrés Dung-Lac, presbítero, y compañeros, mártires
+
+25	Miércoles
+ Miércoles de la XXXIV Semana del Tiempo Ordinario
+
+m	
+ Santa Catalina de Alejandría, virgen y mártir
+
+26	Jueves		
+ Jueves de la XXXIV Semana del Tiempo Ordinario
+
+27	Viernes		
+ Viernes de la XXXIV Semana del Tiempo Ordinario
+
+28	Sábado
+ Sábado de la XXXIV Semana del Tiempo Ordinario
+
+m	
+ Santa María en sábado
+
+Adviento
+29	Domingo		
+ I Domingo de Adviento
+
+I
+30	Lunes	F	
+ San Andrés, apóstol
+
+Diciembre
+Adviento
+1	Martes		
+ Martes de la I Semana de Adviento
+
+I
+2	Miércoles		
+ Miércoles de la I Semana de Adviento
+
+3	Jueves	M	
+ San Francisco Javier, presbítero
+
+4	Viernes
+ Viernes de la I Semana de Adviento
+
+m	
+ San Juan Damasceno, presbítero y doctor de la Iglesia
+
+5	Sábado		
+ Sábado de la I Semana de Adviento
+
+6	Domingo		
+ II Domingo de Adviento
+
+II
+7	Lunes	M	
+ San Ambrosio, obispo y doctor de la Iglesia
+
+8	Martes	S	
+ La Inmaculada Concepción de la Bienaventurada Virgen María
+
+9	Miércoles
+ Miércoles de la II Semana de Adviento
+
+m	
+ San Juan Diego Cuauhtlatoatzin
+
+10	Jueves
+ Jueves de la II Semana de Adviento
+
+m	
+ Nuestra Señora de Loreto
+
+11	Viernes
+ Viernes de la II Semana de Adviento
+
+m	
+ San Dámaso I, papa
+
+12	Sábado	F	
+ Nuestra Señora de Guadalupe
+
+13	Domingo		
+ III Domingo de Adviento «Gaudete»
+
+III
+14	Lunes	M	
+ San Juan de la Cruz, presbítero y doctor de la Iglesia
+
+15	Martes		
+ Martes de la III Semana de Adviento
+
+16	Miércoles		
+ Miércoles de la III Semana de Adviento
+
+17	Jueves		
+ Feria de Adviento (17 de diciembre)
+
+18	Viernes		
+ Feria de Adviento (18 de diciembre)
+
+19	Sábado		
+ Feria de Adviento (19 de diciembre)
+
+20	Domingo		
+ IV Domingo de Adviento
+
+IV
+21	Lunes
+ Feria de Adviento (21 de diciembre)
+
+m*	
+ San Pedro Canisio, presbítero y doctor de la Iglesia
+
+22	Martes		
+ Feria de Adviento (22 de diciembre)
+
+23	Miércoles
+ Feria de Adviento (23 de diciembre)
+
+m*	
+ San Juan Cancio, presbítero
+
+24	Jueves		
+ Feria de Adviento (24 de diciembre)
+
+Tiempo de Navidad
+25	Viernes	S	
+ La Natividad del Señor
+
+IV
+26	Sábado	F	
+ San Esteban, protomártir
+
+27	Domingo	F	
+ La Sagrada Familia de Jesús, María y José
+
+I
+28	Lunes	F	
+ Los Santos Inocentes, mártires
+
+29	Martes
+ Día V dentro de la Octava de la Natividad del Señor
+
+m*	
+ San Tomás Becket, obispo y mártir
+
+30	Miércoles		
+ Día VI dentro de la Octava de la Natividad del Señor
+
+31	Jueves
+ Día VII dentro de la Octava de la Natividad del Señor
+
+m*	
+ San Silvestre I, papa, aqui te paso, para que actualices mi calendario
